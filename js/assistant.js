@@ -249,7 +249,10 @@
     return {
       ar: `أنت الآن في <b>السؤال ${ex.idx + 1} من ${ex.qs.length}</b> — قسم <b>${esc(sec.ar)}</b> (${esc(sec.en)}).<br>نصيحة: اقرأ الجملة كاملة قبل الاختيار، وانتبه للكلمات الدالة مثل <b>since / for / by the time</b>.`,
       en: `You're on question ${ex.idx + 1} of ${ex.qs.length} — ${sec.en}.`,
-      actions: [{ label: "🔍 اقرأ نص السؤال", run: () => { const t = document.getElementById("q-text"); if (t) t.scrollIntoView({ block: "center", behavior: "smooth" }); } }]
+      actions: [
+        { label: "🔍 اقرأ نص السؤال", run: () => { const t = document.getElementById("q-text"); if (t) t.scrollIntoView({ block: "center", behavior: "smooth" }); } },
+        { label: "💡 نصائح للحل", run: () => { if (window.SLEAssist) window.SLEAssist.send("نصائح مذاكرة واستعداد"); } }
+      ]
     };
   }
 
@@ -354,7 +357,8 @@
     const n = norm(text);
 
     /* exam-in-progress questions */
-    if (S.view === "exam" && /هذا السؤال|السؤال الحالي|which question|hint|تلميح|ساعدني هنا|help me now/.test(n)) {
+    const examIntent = /هذا السؤال|السؤال الحالي|السوال الحالي|اي سؤال|اي سوال|وين وصلت|وين انا|رقم السؤال|which question|what question|where am i|hint|تلميح|ساعدني هنا|help me now/;
+    if (S.view === "exam" && examIntent.test(n)) {
       const ctx = examContext();
       if (ctx) {
         if (english) { reply(esc(ctx.en), ctx.actions, true); return; }
