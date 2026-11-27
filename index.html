@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>اختبار تحديد المستوى | الأكاديمية السعودية اللوجستية — مبادرة حلم</title>
+<meta name="description" content="اختبار محاكي لاختبار تحديد المستوى في الأكاديمية السعودية اللوجستية — 60 سؤالًا في 60 دقيقة من بنك يضم أكثر من 570 سؤالًا، مع مساعد ذكي ونتيجة فورية ومراجعة كاملة.">
+<meta name="theme-color" content="#061A2E">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="اختبار تحديد المستوى — الأكاديمية السعودية اللوجستية">
+<meta property="og:description" content="نموذج محاكي دقيق: 60 سؤالًا · 60 دقيقة · نتيجة فورية · مراجعة كاملة مع الشرح.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.jpg">
+<link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+<link rel="apple-touch-icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Tajawal:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-view="home">
+
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<!-- background mesh -->
+<div class="mesh" aria-hidden="true">
+  <span class="m1"></span><span class="m2"></span><span class="m3"></span>
+  <span class="grid-lines"></span>
+</div>
+
+<!-- ═══════════ NAVBAR ═══════════ -->
+<nav class="site-nav" id="site-nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand" data-nav="home">
+      <img src="assets/logo.jpg" alt="شعار مبادرة حلم" class="brand-logo" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-ar">مبادرة حلم</span>
+        <span class="brand-en">Hulm Initiative</span>
+      </span>
+    </a>
+    <div class="nav-links" id="nav-links">
+      <a href="#features" data-scroll="features">المزايا</a>
+      <a href="#skills" data-scroll="skills">أقسام الاختبار</a>
+      <a href="#how" data-scroll="how">كيف يعمل</a>
+      <a href="#faq" data-scroll="faq">الأسئلة الشائعة</a>
+    </div>
+    <div class="nav-actions">
+      <button class="kbd-hint" id="btn-palette" type="button" aria-label="فتح لوحة الأوامر">
+        <span>🔍</span><span>بحث سريع</span><kbd>Ctrl</kbd><kbd>K</kbd>
+      </button>
+      <button class="icon-btn" id="btn-theme" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي">
+        <span id="theme-icon">🌙</span>
+      </button>
+      <button class="icon-btn burger" id="btn-burger" type="button" aria-label="القائمة" aria-expanded="false">
+        <span>☰</span>
+      </button>
+      <button class="btn btn-sm" id="btn-nav-start" type="button">ابدأ الاختبار</button>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="#features" data-scroll="features">المزايا</a>
+  <a href="#skills" data-scroll="skills">أقسام الاختبار</a>
+  <a href="#how" data-scroll="how">كيف يعمل</a>
+  <a href="#faq" data-scroll="faq">الأسئلة الشائعة</a>
+  <button class="btn btn-block" type="button" data-start>ابدأ الاختبار الآن</button>
+</div>
+
+<main id="main">
+
+<!-- ═══════════ VIEW: HOME ═══════════ -->
+<div class="view active" id="view-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="hero-badges">
+          <span class="pill pill-gold">🔥 أحدث التجميعات</span>
+          <span class="pill pill-blue">⚡ نموذج 1447هـ</span>
+          <span class="pill pill-soft">🤖 مساعد ذكي مدمج</span>
+        </div>
+        <h1 class="hero-title">
+          اختبار تحديد المستوى
+          <span class="line2">الأكاديمية السعودية اللوجستية</span>
+        </h1>
+        <p class="hero-en">Saudi Logistics Academy — Level Placement Mock Exam</p>
+        <p class="hero-desc">
+          نموذج محاكي مطابق للاختبار الرسمي: <strong id="hero-bank-count">570+</strong> سؤالًا في البنك،
+          تُختار منها <strong>60 سؤالًا عشوائيًا</strong> لكل محاولة، ومدة الحل <strong>60 دقيقة</strong> —
+          مع نتيجة فورية ومراجعة كاملة لكل سؤال.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-lg" type="button" data-start>🚀 ابدأ الاختبار الآن</button>
+          <button class="btn btn-ghost btn-lg" type="button" data-assist-open>🤖 اسأل المساعد الذكي</button>
+        </div>
+        <div class="hero-stats">
+          <div class="hstat"><b id="stat-bank">570+</b><span>سؤال في البنك</span></div>
+          <div class="hstat"><b>60</b><span>سؤالًا للمحاولة</span></div>
+          <div class="hstat"><b>60</b><span>دقيقة</span></div>
+          <div class="hstat"><b>11</b><span>قسمًا</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="q-preview">
+          <div class="qp-head">
+            <span class="qp-chip">Tenses &amp; Verbs</span>
+            <span class="qp-timer">59:12 ⏳</span>
+          </div>
+          <p class="qp-q">She ______ for two hours before the show started.</p>
+          <div class="qp-opt"><span class="l">A</span>was singing</div>
+          <div class="qp-opt"><span class="l">B</span>were singing</div>
+          <div class="qp-opt ok"><span class="l">C</span>had been singing ✓</div>
+          <div class="qp-opt"><span class="l">D</span>have sung</div>
+        </div>
+        <div class="float-card fc-1"><span class="ico">⏱️</span> تسليم تلقائي</div>
+        <div class="float-card fc-2"><span class="ico">📊</span> نتيجة فورية</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip" aria-hidden="true">
+    <div class="strip-track" id="strip-track"></div>
+  </div>
+
+  <!-- FEATURES BENTO -->
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> لماذا هذا الاختبار؟</span>
+        <h2 class="section-title">تجربة <span class="grad-text">ذكية</span> بمعايير عالمية</h2>
+        <p class="section-sub">كل تفصيل مصمَّم ليوصلك للاختبار الرسمي وأنت واثق ومستعد تمامًا.</p>
+      </div>
+      <div class="bento">
+        <article class="bcard span2" data-reveal>
+          <span class="spark">✨</span>
+          <div class="bico">🎯</div>
+          <h3>محاكاة مطابقة للاختبار الرسمي</h3>
+          <p>نفس عدد الأسئلة، نفس مدة الحل، ونفس أقسام المهارات — سؤال واحد في الشاشة، بدون رجوع، وتسليم تلقائي عند انتهاء الوقت.</p>
+          <ul class="mini-list">
+            <li><span class="tick">✓</span> 60 سؤالًا · 60 دقيقة · 11 قسمًا</li>
+            <li><span class="tick">✓</span> أسئلة مختلفة في كل محاولة</li>
+          </ul>
+        </article>
+        <article class="bcard accent" data-reveal="scale">
+          <div class="bico">🤖</div>
+          <h3>مساعد ذكي عائم</h3>
+          <p>يساعدك في التنقل بالموقع ويجيب استفساراتك عن الاختبار والدورة فورًا — بالعربية والإنجليزية.</p>
+        </article>
+        <article class="bcard" data-reveal>
+          <div class="bico">⚡</div>
+          <h3>نتيجة فورية</h3>
+          <p>نسبة مئوية + مستوى + مراجعة كاملة بعد التسليم مباشرة.</p>
+        </article>
+        <article class="bcard span2" data-reveal>
+          <div class="bico">💡</div>
+          <h3>شرح عربي لكل سؤال</h3>
+          <p>في المراجعة تجد الإجابة الصحيحة مع تفسير القاعدة النحوية بالعربية، حتى تفهم <em>لماذا</em> هذه الإجابة صحيحة.</p>
+        </article>
+        <article class="bcard" data-reveal>
+          <div class="bico">🔒</div>
+          <h3>خصوصية كاملة</h3>
+          <p>بياناتك تُحفظ في متصفحك فقط، ولا تُرسل لأي خادم.</p>
+        </article>
+        <article class="bcard" data-reveal>
+          <div class="bico">📱</div>
+          <h3>يعمل على كل الأجهزة</h3>
+          <p>جوال، تابلت، وحاسب — بواجهة عربية RTL سلسة.</p>
+        </article>
+        <article class="bcard span2" data-reveal="right">
+          <div class="bico">⌨️</div>
+          <h3>اختصارات لوحة المفاتيح وبحث سريع</h3>
+          <p>استخدم <b>1-4</b> لاختيار الإجابة و<b>Enter</b> للانتقال، و<b>Ctrl + K</b> لفتح لوحة البحث السريع والتنقل بين كل أقسام الموقع.</p>
+        </article>
+        <article class="bcard" data-reveal>
+          <div class="bico">🗂️</div>
+          <h3>بنك أسئلة ضخم</h3>
+          <p><span id="stat-bank2">570+</span> سؤالًا موزعة على 11 قسمًا — تتجدد أسئلتك كل محاولة.</p>
+        </article>
+        <article class="bcard accent" data-reveal="scale">
+          <div class="bico">🎓</div>
+          <h3>دورة تجهيز مكثّفة</h3>
+          <p>أحدث التجميعات مع الحلول والشروح — اشتراك مباشر عبر تليجرام.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> 11 قسمًا</span>
+        <h2 class="section-title">أقسام <span class="grad-text">الاختبار</span> ومهاراته</h2>
+        <p class="section-sub">بنك الأسئلة موزَّع على أقسام المهارات التي يشملها الاختبار الرسمي.</p>
+      </div>
+      <div class="skills" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> خطوة بخطوة</span>
+        <h2 class="section-title">كيف يعمل <span class="grad-text">الاختبار؟</span></h2>
+        <p class="section-sub">أربع خطوات فقط تفصلك عن معرفة مستواك الحقيقي.</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-reveal>
+          <div class="num">1</div>
+          <div>
+            <h4>سجّل بياناتك</h4>
+            <p>الاسم ورقم الجوال والإيميل — لتوثيق نتيجتك وإرسالها.</p>
+            <span class="en-sub">Register your details</span>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="num">2</div>
+          <div>
+            <h4>ابدأ الأسئلة</h4>
+            <p>60 سؤالًا عشوائيًا، سؤال واحد في كل شاشة.</p>
+            <span class="en-sub">Start the questions</span>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="num">3</div>
+          <div>
+            <h4>أجب وأكمل</h4>
+            <p>لا رجوع للخلف، ولا انتقال بدون اختيار إجابة.</p>
+            <span class="en-sub">Answer &amp; continue</span>
+          </div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="num">4</div>
+          <div>
+            <h4>شاهد نتيجتك</h4>
+            <p>نسبة ومستوى ومراجعة كاملة مع الشرح.</p>
+            <span class="en-sub">See your result</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot"></span> الأسئلة الشائعة</span>
+        <h2 class="section-title">أسئلة <span class="grad-text">متكررة</span></h2>
+        <p class="section-sub">كل ما تحتاج معرفته قبل أن تبدأ.</p>
+      </div>
+      <div class="faq" id="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band" data-reveal="scale">
+        <h2>جاهز تعرف مستواك الحقيقي؟</h2>
+        <p>ابدأ الآن الاختبار المجاني، واحصل على نتيجتك ومراجعة كاملة في أقل من ساعة.</p>
+        <div class="cta-actions">
+          <button class="btn btn-gold btn-lg" type="button" data-start>🚀 ابدأ الاختبار مجانًا</button>
+          <button class="btn btn-ghost btn-lg" type="button" data-assist-open>💬 تحدّث مع المساعد</button>
+        </div>
+        <div class="cta-trust">
+          <span>✓ بدون رسوم</span>
+          <span>✓ نتيجة فورية</span>
+          <span>✓ لا يحتاج تحميل</span>
+          <span>✓ يعمل على الجوال</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /view-home -->
+
+<!-- ═══════════ VIEW: REGISTER ═══════════ -->
+<div class="view" id="view-register">
+  <div class="auth-wrap">
+    <div class="auth-grid">
+      <aside class="auth-side">
+        <img src="assets/logo.jpg" alt="شعار مبادرة حلم" class="as-logo" width="64" height="64">
+        <h3>قبل أن تبدأ</h3>
+        <p>ثلاث معلومات فقط تسجّلها مرة واحدة، وستُستخدم لتوثيق نتيجتك وإرسال توصيتك التدريبية.</p>
+        <ul>
+          <li><span class="t">✓</span> بياناتك تُحفظ في متصفحك فقط ولا تُرسل لأي خادم.</li>
+          <li><span class="t">✓</span> الاختبار 60 سؤالًا في 60 دقيقة — لا يمكن إيقاف المؤقّت.</li>
+          <li><span class="t">✓</span> لا رجوع للسؤال السابق، والانتقال يتطلب اختيار إجابة.</li>
+          <li><span class="t">✓</span> تُعرض الإجابات الصحيحة بعد إنهاء الاختبار فقط.</li>
+        </ul>
+      </aside>
+      <div class="auth-form">
+        <h2>تسجيل بيانات المتقدم</h2>
+        <p class="sub">جميع الحقول إلزامية.</p>
+        <form id="reg-form" novalidate autocomplete="on">
+          <div class="field" id="fld-name">
+            <label for="f-name">الاسم الكامل <span class="en-lab">Full name</span> <span class="req">*</span></label>
+            <div class="inp-wrap">
+              <span class="inp-ico">👤</span>
+              <input type="text" id="f-name" name="name" placeholder="اكتب اسمك الكامل" autocomplete="name" required>
+            </div>
+            <span class="err" data-err="name"></span>
+          </div>
+          <div class="field" id="fld-phone">
+            <label for="f-phone">رقم الجوال <span class="en-lab">Mobile number</span> <span class="req">*</span></label>
+            <div class="inp-wrap">
+              <span class="inp-ico">📱</span>
+              <input type="tel" id="f-phone" name="phone" placeholder="05xxxxxxxx" inputmode="tel" autocomplete="tel" required dir="ltr">
+            </div>
+            <span class="err" data-err="phone"></span>
+          </div>
+          <div class="field" id="fld-email">
+            <label for="f-email">البريد الإلكتروني <span class="en-lab">Email address</span> <span class="req">*</span></label>
+            <div class="inp-wrap">
+              <span class="inp-ico">✉️</span>
+              <input type="email" id="f-email" name="email" placeholder="example@email.com" inputmode="email" autocomplete="email" required dir="ltr">
+            </div>
+            <span class="err" data-err="email"></span>
+          </div>
+          <button type="submit" class="btn btn-block btn-lg" style="margin-top:6px">✅ تسجيل وبدء الاختبار</button>
+          <p class="fineprint">بالتسجيل أنت توافق على استخدام بياناتك لأغراض إرسال نتيجتك وتفاصيل الدورة فقط.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════ VIEW: EXAM ═══════════ -->
+<div class="view" id="view-exam">
+  <div class="exam-shell">
+    <div class="exam-bar">
+      <div class="eb-brand">
+        <img src="assets/logo.jpg" alt="" width="34" height="34">
+        <span><b>اختبار تحديد المستوى</b><span>SLE Placement Test</span></span>
+      </div>
+      <div class="eb-progress">
+        <div class="lbl"><span>السؤال <b id="q-now">1</b> من <b id="q-all">60</b></span><span id="q-answered">0 مُجاب</span></div>
+        <div class="track"><i id="q-bar"></i></div>
+      </div>
+      <div class="timer-pill" id="timer-pill"><span>⏳</span><span id="timer-text">60:00</span></div>
+    </div>
+
+    <div class="q-stage">
+      <div class="q-card" id="q-card">
+        <div class="q-head">
+          <span class="q-chip" id="q-section">—</span>
+          <span class="q-chip q-chip-ghost" id="q-section-en">—</span>
+          <span class="q-chip q-chip-freq" id="q-freq" hidden>🔥 سؤال متكرر</span>
+        </div>
+        <p class="q-body" id="q-text" dir="ltr" lang="en"></p>
+        <div class="opts" id="q-options" role="radiogroup" aria-label="خيارات الإجابة"></div>
+        <div class="q-foot">
+          <div class="q-hint">
+            <span>اضغط</span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd><span>للاختيار ·</span><kbd>Enter</kbd><span>للتالي</span>
+          </div>
+          <button class="btn" id="btn-next" type="button" disabled>السؤال التالي ⬅</button>
+        </div>
+      </div>
+      <div class="dots" id="q-dots" aria-hidden="true"></div>
+    </div>
+    <p class="exam-foot">🔒 لن تظهر الإجابات الصحيحة إلا بعد إنهاء جميع الأسئلة.</p>
+  </div>
+</div>
+
+<!-- ═══════════ VIEW: RESULT ═══════════ -->
+<div class="view" id="view-result">
+  <div class="result-wrap">
+    <div class="score-hero">
+      <div class="score-ring">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="scoreGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#43BF95"/>
+              <stop offset="55%" stop-color="#2FA37C"/>
+              <stop offset="100%" stop-color="#1F6FB2"/>
+            </linearGradient>
+          </defs>
+          <circle class="bgc" cx="60" cy="60" r="54"/>
+          <circle class="fgc" id="ring" cx="60" cy="60" r="54"/>
+        </svg>
+        <div class="inner">
+          <span class="pct" id="res-pct">0%</span>
+          <span class="cap">النتيجة</span>
+        </div>
+      </div>
+      <div class="verdict v-good" id="res-verdict">—</div>
+      <h2 class="res-title" id="res-greeting">—</h2>
+      <p class="res-sub" id="res-sub">—</p>
+      <div class="res-stats">
+        <div class="rstat ok"><b id="res-correct">0</b><span>إجابة صحيحة</span></div>
+        <div class="rstat bad"><b id="res-wrong">0</b><span>إجابة خاطئة</span></div>
+        <div class="rstat time"><b id="res-time">--:--</b><span>الوقت المستغرق</span></div>
+      </div>
+    </div>
+
+    <div class="pitch" id="pitch">
+      <h3>💎<span>خطوتك التالية لتثبيت مستواك</span></h3>
+      <p>بناءً على نتيجتك، أنت <b>بحاجة إلى تدريب مركّز</b> على أكثر الأسئلة تكرارًا في الاختبار الرسمي — وهنا يأتي دور دورة الأكاديمية اللوجستية.</p>
+      <ul>
+        <li><span class="t">✓</span> تدريب شامل على جميع أقسام الاختبار</li>
+        <li><span class="t">✓</span> أحدث التجميعات وأكثر الأسئلة تكرارًا مع الحلول</li>
+        <li><span class="t">✓</span> شرح مبسّط لطريقة الإجابة الصحيحة</li>
+        <li><span class="t">✓</span> محتوى كامل وجاهز من لحظة الاشتراك — بدون انتظار</li>
+      </ul>
+      <div class="price">
+        <span class="old">الرسوم الأصلية أعلى</span>
+        <span class="now">75 ريال فقط</span>
+        <span class="note">بعد الخصم — لجميع المراحل</span>
+      </div>
+      <p style="text-align:center;font-weight:800;color:var(--ink)">اضغط الزر وستنتقل لبرنامج التليجرام برسالة جاهزة تحتوي بياناتك ونتيجتك 👇</p>
+      <a class="btn btn-telegram btn-lg btn-block" id="btn-telegram" href="#" target="_blank" rel="noopener" style="margin-top:10px">
+        📩 إرسال نتيجتي وطلب الاشتراك
+      </a>
+    </div>
+
+    <div class="review-panel">
+      <div class="review-head">
+        <h3>📖 مراجعة الأسئلة</h3>
+        <div class="seg" id="review-seg">
+          <button type="button" class="on" data-f="all">الكل</button>
+          <button type="button" data-f="wrong">❌ الخاطئة</button>
+          <button type="button" data-f="correct">✅ الصحيحة</button>
+        </div>
+      </div>
+      <div class="review-list" id="review-list"></div>
+    </div>
+
+    <div class="res-actions">
+      <button class="btn" type="button" id="btn-retry">🔄 محاولة جديدة بأسئلة مختلفة</button>
+      <button class="btn btn-ghost" type="button" data-nav="home">🏠 الصفحة الرئيسية</button>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="site-footer" id="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <img src="assets/logo.jpg" alt="" width="52" height="52">
+          <span>
+            <b>مبادرة حلم</b>
+            <span>Hulm Initiative</span>
+          </span>
+        </div>
+        <p class="foot-desc">مبادرة حلم — الأكاديمية السعودية اللوجستية. نموذج محاكي تدريبي غير رسمي لأغراض التدريب فقط.</p>
+      </div>
+      <div class="foot-col">
+        <h5>روابط سريعة</h5>
+        <a href="#features" data-scroll="features">المزايا</a>
+        <a href="#skills" data-scroll="skills">أقسام الاختبار</a>
+        <a href="#how" data-scroll="how">كيف يعمل</a>
+        <a href="#faq" data-scroll="faq">الأسئلة الشائعة</a>
+      </div>
+      <div class="foot-col">
+        <h5>تواصل معنا</h5>
+        <a href="https://t.me/iTx7llxb_15" target="_blank" rel="noopener">تيليجرام — الدعم والاشتراك</a>
+        <a href="#home" data-nav="home">ابدأ الاختبار</a>
+        <p class="en" style="color:rgba(255,255,255,.45)">Saudi Logistics Academy</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> جميع الحقوق محفوظة — مبادرة حلم | الأكاديمية السعودية اللوجستية</span>
+      <span class="en">Unofficial practice mock — for training purposes only</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════ FLOATING ASSISTANT ═══════════ -->
+<button class="fab" id="fab" type="button" aria-label="المساعد الذكي" aria-expanded="false" aria-controls="assist">
+  <span id="fab-icon">🤖</span>
+  <span class="fab-badge" id="fab-badge">1</span>
+</button>
+
+<section class="assist" id="assist" role="dialog" aria-label="المساعد الذكي" aria-modal="false">
+  <header class="as-head">
+    <div class="as-av">🤖</div>
+    <div class="as-id">
+      <b>مساعد حلم الذكي</b>
+      <span id="as-status">متصل — يساعدك في التنقل والاستفسارات</span>
+    </div>
+    <button class="as-x" type="button" id="assist-close" aria-label="إغلاق">✕</button>
+  </header>
+  <div class="as-tabs" role="tablist">
+    <button class="as-tab on" type="button" data-tab="chat" role="tab" aria-selected="true">💬 المحادثة</button>
+    <button class="as-tab" type="button" data-tab="nav" role="tab" aria-selected="false">🧭 التنقل</button>
+  </div>
+
+  <div class="as-body" id="as-body" role="log" aria-live="polite" aria-label="محادثة المساعد"></div>
+  <div class="as-navlist" id="as-navlist" hidden></div>
+
+  <div class="chips" id="as-chips"></div>
+  <div class="as-input-row">
+    <textarea class="as-input" id="as-input" rows="1" placeholder="اكتب سؤالك… (عربي أو English)" aria-label="رسالتك"></textarea>
+    <button class="as-send" id="as-send" type="button" aria-label="إرسال">➤</button>
+  </div>
+</section>
+
+<!-- ═══════════ COMMAND PALETTE ═══════════ -->
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="لوحة الأوامر">
+  <div class="pal-box">
+    <div class="pal-in">
+      <span class="s">🔍</span>
+      <input type="text" id="pal-input" placeholder="ابحث عن قسم، سؤال شائع، أو إجراء…" aria-label="بحث">
+      <kbd>ESC</kbd>
+    </div>
+    <div class="pal-list" id="pal-list"></div>
+    <div class="pal-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> تنقل</span>
+      <span><kbd>Enter</kbd> فتح</span>
+      <span><kbd>Esc</kbd> إغلاق</span>
+    </div>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="data/questions.js"></script>
+<script src="js/app.js"></script>
+<script src="js/assistant.js"></script>
+</body>
+</html>
