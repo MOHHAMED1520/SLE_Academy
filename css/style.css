@@ -526,6 +526,13 @@ body[data-view="exam"]{background:var(--bg)}
   font-size:.8rem;color:rgba(255,255,255,.55);
 }
 .foot-bottom .en{color:rgba(255,255,255,.45);font-size:.75rem}
+.foot-edition{
+  color:rgba(255,255,255,.5);font-size:.75rem;
+  border:1px solid rgba(255,255,255,.12);border-radius:999px;
+  padding:3px 10px;display:inline-flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,.03);
+}
+.foot-edition .ltr-inline{font-size:.72rem;color:rgba(255,255,255,.4)}
 
 /* ── 15. Exam shell ─────────────────────────────────────────── */
 .exam-shell{min-height:100vh;display:flex;flex-direction:column;padding-block:18px 96px}
